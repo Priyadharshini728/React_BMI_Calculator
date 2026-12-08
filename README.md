@@ -1618,11 +1618,11 @@ createRoot(document.getElementById("root")).render(
 
 ### 1. Home Page
 
-![PULSE Home Page](src/screenshot/s1.png)
+![PULSE Home Page](src/screenshot/s1.jpeg)
 
 ### 2. BMI Calculator / Result Page
 
-![PULSE BMI Output](src/screenshot/s2.png)
+![PULSE BMI Output](src/screenshot/s2.jpeg)
 
 
 ## RESULT
